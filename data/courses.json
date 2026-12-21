@@ -1,0 +1,11 @@
+[
+  {
+    "course_id": "C001",
+    "name": "大学英语",
+    "capacity": 20,
+    "status": "open",
+    "teacher": "ms杨",
+    "credit": 1.0,
+    "enabled": "closed"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "username": "admin",
+    "password": "a626fd7e099e5ff1a28c41ec33843214$7f24a9787f76cab514351bdd17b17262ca0b8704e4506810097e55106c824e10",
+    "role": "admin",
+    "enabled": true
+  },
+  {
+    "username": "zhangsan",
+    "password": "97d8c68be98cf7cb97e9fb3b28fbe965$0feab12a4727b04c31a7c0a5ab9e50a35284575b009ebb3610f83c98c801c014",
+    "role": "student",
+    "enabled": true
+  },
+  {
+    "username": "cc",
+    "password": "df661f1492c325a46664b355194359e6$e15b29aa06246b35a50ac4a6df670892873367ef8f954eacd5c137c1c131ef26",
+    "role": "student",
+    "enabled": true
+  },
+  {
+    "username": "小明",
+    "password": "af902d2efda810da943a209cbef93c89$c36b17c8710de0d717e85c97eba2843d1ee0c5d2e8a3b8d433869f5bb62afb60",
+    "role": "student",
+    "enabled": true
+  }
+]
